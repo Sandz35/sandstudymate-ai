@@ -27,6 +27,9 @@
 {"id": "r25", "subject": "science", "query": "why we have seasons", "expect": ["science/universe-solar-system/04_orbits_rotation_and_seasons.md"]}
 {"id": "r26", "subject": "science", "query": "phases of the Moon and eclipses", "expect": ["science/universe-solar-system/05_moon_phases_and_eclipses.md"]}
 {"id": "r27", "subject": "science", "query": "the difference between a comet and a meteor", "expect": ["science/universe-solar-system/06_small_solar_system_bodies.md"]}
+{"id": "r28", "subject": "science", "query": "how electrical power is measured", "expect": ["science/electricity/05_electrical_energy_and_power.md"]}
+{"id": "r29", "subject": "science", "query": "the scientific name of a mango tree", "expect": ["science/scientific-names/03_plant_scientific_names.md"]}
+{"id": "r30", "subject": "science", "query": "why we need a balanced diet", "expect": ["science/human-body/07_nutrition_and_body_systems.md"]}
 {"id": "n01", "subject": "science", "query": "who won the football game", "expect": []}
 {"id": "n02", "subject": "math", "query": "best pizza toppings", "expect": []}
 {"id": "n03", "subject": "science", "query": "how to bake a chocolate cake", "expect": []}

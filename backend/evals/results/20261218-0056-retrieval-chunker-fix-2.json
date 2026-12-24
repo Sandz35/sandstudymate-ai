@@ -1,0 +1,591 @@
+{
+  "summary": {
+    "label": "chunker-fix-2",
+    "min_score": 0.37,
+    "cases": 33,
+    "hit_at_1": 0.9,
+    "hit_at_3": 0.967,
+    "mrr": 0.933,
+    "offtopic_rejected": 1.0,
+    "cost_usd": 1e-05,
+    "models": {
+      "titan-embed-text-v2": {
+        "calls": 33,
+        "in": 250,
+        "out": 0,
+        "ms": 18607
+      }
+    },
+    "guardrail_units": 0
+  },
+  "cases": [
+    {
+      "id": "r01",
+      "query": "finding 20 percent of a number",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "math/percentages/percentages.md",
+          "score": 0.639
+        },
+        {
+          "source": "math/percentages/percentages.md",
+          "score": 0.479
+        },
+        {
+          "source": "math/percentages/percentages.md",
+          "score": 0.412
+        }
+      ]
+    },
+    {
+      "id": "r02",
+      "query": "sale prices and discounts using percents",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "math/percentages/percentages.md",
+          "score": 0.635
+        },
+        {
+          "source": "math/percentages/percentages.md",
+          "score": 0.431
+        }
+      ]
+    },
+    {
+      "id": "r03",
+      "query": "the longest side of a right triangle",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "math/intro-trigonometry/intro-trigonometry.md",
+          "score": 0.678
+        },
+        {
+          "source": "math/intro-trigonometry/intro-trigonometry.md",
+          "score": 0.595
+        },
+        {
+          "source": "math/intro-trigonometry/intro-trigonometry.md",
+          "score": 0.501
+        }
+      ]
+    },
+    {
+      "id": "r04",
+      "query": "sine cosine and tangent as ratios",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "math/intro-trigonometry/intro-trigonometry.md",
+          "score": 0.768
+        }
+      ]
+    },
+    {
+      "id": "r05",
+      "query": "why does it rain",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/water-cycle/water-cycle.md",
+          "score": 0.388
+        }
+      ]
+    },
+    {
+      "id": "r06",
+      "query": "water vapor cooling into clouds",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/water-cycle/water-cycle.md",
+          "score": 0.564
+        },
+        {
+          "source": "science/water-cycle/water-cycle.md",
+          "score": 0.421
+        }
+      ]
+    },
+    {
+      "id": "r07",
+      "query": "why a balloon rubbed on hair sticks to a wall",
+      "ok": true,
+      "rank": 2,
+      "top": [
+        {
+          "source": "science/electricity/09_practice_questions.md",
+          "score": 0.802
+        },
+        {
+          "source": "science/electricity/01_what_is_electricity.md",
+          "score": 0.596
+        },
+        {
+          "source": "science/electricity/10_hands_on_activities.md",
+          "score": 0.488
+        }
+      ]
+    },
+    {
+      "id": "r08",
+      "query": "what a circuit needs for a bulb to light",
+      "ok": true,
+      "rank": 2,
+      "top": [
+        {
+          "source": "science/electricity/09_practice_questions.md",
+          "score": 0.703
+        },
+        {
+          "source": "science/electricity/10_hands_on_activities.md",
+          "score": 0.56
+        },
+        {
+          "source": "science/electricity/02_electric_circuits.md",
+          "score": 0.542
+        }
+      ]
+    },
+    {
+      "id": "r09",
+      "query": "materials that let electricity flow and materials that block it",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/electricity/03_conductors_and_insulators.md",
+          "score": 0.443
+        },
+        {
+          "source": "science/electricity/03_conductors_and_insulators.md",
+          "score": 0.429
+        },
+        {
+          "source": "science/electricity/03_conductors_and_insulators.md",
+          "score": 0.408
+        }
+      ]
+    },
+    {
+      "id": "r10",
+      "query": "difference between series and parallel circuits",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/electricity/04_series_and_parallel_circuits.md",
+          "score": 0.829
+        },
+        {
+          "source": "science/electricity/04_series_and_parallel_circuits.md",
+          "score": 0.743
+        },
+        {
+          "source": "science/electricity/04_series_and_parallel_circuits.md",
+          "score": 0.657
+        }
+      ]
+    },
+    {
+      "id": "r11",
+      "query": "staying safe around electricity and water",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/electricity/06_electrical_safety.md",
+          "score": 0.722
+        },
+        {
+          "source": "science/electricity/06_electrical_safety.md",
+          "score": 0.679
+        },
+        {
+          "source": "science/electricity/06_electrical_safety.md",
+          "score": 0.64
+        }
+      ]
+    },
+    {
+      "id": "r12",
+      "query": "how an electromagnet works",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/electricity/07_magnets_and_electromagnets.md",
+          "score": 0.719
+        },
+        {
+          "source": "science/electricity/07_magnets_and_electromagnets.md",
+          "score": 0.573
+        },
+        {
+          "source": "science/electricity/09_practice_questions.md",
+          "score": 0.452
+        }
+      ]
+    },
+    {
+      "id": "r13",
+      "query": "cells tissues and organs",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/human-body/01_cells_tissues_and_organs.md",
+          "score": 0.649
+        },
+        {
+          "source": "science/human-body/01_cells_tissues_and_organs.md",
+          "score": 0.644
+        },
+        {
+          "source": "science/human-body/01_cells_tissues_and_organs.md",
+          "score": 0.619
+        }
+      ]
+    },
+    {
+      "id": "r14",
+      "query": "how bones and muscles help us move",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/human-body/02_skeletal_and_muscular_systems.md",
+          "score": 0.795
+        },
+        {
+          "source": "science/human-body/02_skeletal_and_muscular_systems.md",
+          "score": 0.751
+        },
+        {
+          "source": "science/human-body/02_skeletal_and_muscular_systems.md",
+          "score": 0.635
+        }
+      ]
+    },
+    {
+      "id": "r15",
+      "query": "where food goes after we swallow it",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/human-body/03_digestive_system.md",
+          "score": 0.597
+        },
+        {
+          "source": "science/human-body/03_digestive_system.md",
+          "score": 0.475
+        },
+        {
+          "source": "science/human-body/03_digestive_system.md",
+          "score": 0.389
+        }
+      ]
+    },
+    {
+      "id": "r16",
+      "query": "how the heart pumps blood and the lungs breathe",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/human-body/04_respiratory_and_circulatory_systems.md",
+          "score": 0.705
+        },
+        {
+          "source": "science/human-body/04_respiratory_and_circulatory_systems.md",
+          "score": 0.643
+        },
+        {
+          "source": "science/human-body/04_respiratory_and_circulatory_systems.md",
+          "score": 0.636
+        }
+      ]
+    },
+    {
+      "id": "r17",
+      "query": "how the brain sends messages and the five senses",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/human-body/05_nervous_system_and_senses.md",
+          "score": 0.653
+        },
+        {
+          "source": "science/human-body/05_nervous_system_and_senses.md",
+          "score": 0.598
+        },
+        {
+          "source": "science/human-body/05_nervous_system_and_senses.md",
+          "score": 0.585
+        }
+      ]
+    },
+    {
+      "id": "r18",
+      "query": "how the body fights germs",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/human-body/06_excretory_and_immune_systems.md",
+          "score": 0.741
+        },
+        {
+          "source": "science/human-body/06_excretory_and_immune_systems.md",
+          "score": 0.491
+        },
+        {
+          "source": "science/human-body/06_excretory_and_immune_systems.md",
+          "score": 0.474
+        }
+      ]
+    },
+    {
+      "id": "r19",
+      "query": "why scientists give living things two-part names",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/scientific-names/01_why_scientific_names.md",
+          "score": 0.766
+        },
+        {
+          "source": "science/scientific-names/01_why_scientific_names.md",
+          "score": 0.719
+        },
+        {
+          "source": "science/scientific-names/01_why_scientific_names.md",
+          "score": 0.709
+        }
+      ]
+    },
+    {
+      "id": "r20",
+      "query": "the scientific name of a lion",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/scientific-names/02_animal_scientific_names.md",
+          "score": 0.756
+        },
+        {
+          "source": "science/scientific-names/02_animal_scientific_names.md",
+          "score": 0.609
+        },
+        {
+          "source": "science/scientific-names/02_animal_scientific_names.md",
+          "score": 0.37
+        }
+      ]
+    },
+    {
+      "id": "r21",
+      "query": "levels of classification from kingdom to species",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/scientific-names/04_classifying_living_things.md",
+          "score": 0.626
+        },
+        {
+          "source": "science/scientific-names/04_classifying_living_things.md",
+          "score": 0.557
+        },
+        {
+          "source": "science/scientific-names/04_classifying_living_things.md",
+          "score": 0.478
+        }
+      ]
+    },
+    {
+      "id": "r22",
+      "query": "what a galaxy is",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/universe-solar-system/01_universe_and_galaxies.md",
+          "score": 0.843
+        },
+        {
+          "source": "science/universe-solar-system/01_universe_and_galaxies.md",
+          "score": 0.525
+        },
+        {
+          "source": "science/universe-solar-system/01_universe_and_galaxies.md",
+          "score": 0.452
+        }
+      ]
+    },
+    {
+      "id": "r23",
+      "query": "why the Sun is a star",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/universe-solar-system/02_sun_and_stars.md",
+          "score": 0.822
+        },
+        {
+          "source": "science/universe-solar-system/02_sun_and_stars.md",
+          "score": 0.481
+        },
+        {
+          "source": "science/universe-solar-system/02_sun_and_stars.md",
+          "score": 0.475
+        }
+      ]
+    },
+    {
+      "id": "r24",
+      "query": "the order of the planets from the Sun",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/universe-solar-system/03_planets.md",
+          "score": 0.821
+        },
+        {
+          "source": "science/universe-solar-system/03_planets.md",
+          "score": 0.613
+        },
+        {
+          "source": "science/universe-solar-system/03_planets.md",
+          "score": 0.488
+        }
+      ]
+    },
+    {
+      "id": "r25",
+      "query": "why we have seasons",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/universe-solar-system/04_orbits_rotation_and_seasons.md",
+          "score": 0.714
+        },
+        {
+          "source": "science/universe-solar-system/04_orbits_rotation_and_seasons.md",
+          "score": 0.461
+        }
+      ]
+    },
+    {
+      "id": "r26",
+      "query": "phases of the Moon and eclipses",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/universe-solar-system/05_moon_phases_and_eclipses.md",
+          "score": 0.845
+        },
+        {
+          "source": "science/universe-solar-system/05_moon_phases_and_eclipses.md",
+          "score": 0.787
+        },
+        {
+          "source": "science/universe-solar-system/05_moon_phases_and_eclipses.md",
+          "score": 0.707
+        }
+      ]
+    },
+    {
+      "id": "r27",
+      "query": "the difference between a comet and a meteor",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/universe-solar-system/06_small_solar_system_bodies.md",
+          "score": 0.59
+        },
+        {
+          "source": "science/universe-solar-system/06_small_solar_system_bodies.md",
+          "score": 0.55
+        },
+        {
+          "source": "science/universe-solar-system/06_small_solar_system_bodies.md",
+          "score": 0.549
+        }
+      ]
+    },
+    {
+      "id": "r28",
+      "query": "how electrical power is measured",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/electricity/05_electrical_energy_and_power.md",
+          "score": 0.597
+        }
+      ]
+    },
+    {
+      "id": "r29",
+      "query": "the scientific name of a mango tree",
+      "ok": true,
+      "rank": 1,
+      "top": [
+        {
+          "source": "science/scientific-names/03_plant_scientific_names.md",
+          "score": 0.448
+        },
+        {
+          "source": "science/scientific-names/03_plant_scientific_names.md",
+          "score": 0.4
+        }
+      ]
+    },
+    {
+      "id": "r30",
+      "query": "why we need a balanced diet",
+      "ok": false,
+      "rank": 0,
+      "top": []
+    },
+    {
+      "id": "n01",
+      "query": "who won the football game",
+      "ok": true,
+      "rank": 0,
+      "top": []
+    },
+    {
+      "id": "n02",
+      "query": "best pizza toppings",
+      "ok": true,
+      "rank": 0,
+      "top": []
+    },
+    {
+      "id": "n03",
+      "query": "how to bake a chocolate cake",
+      "ok": true,
+      "rank": 0,
+      "top": []
+    }
+  ]
+}

@@ -28,6 +28,10 @@ keywords:
 
 Food supplies energy and materials for growth and repair. The body needs a variety of nutrients, including carbohydrates, proteins, fats, vitamins, and minerals.
 
+## Why Do We Need a Balanced Diet?
+
+A **balanced diet** means eating a variety of foods in sensible amounts. No single food has every nutrient the body needs. Fruits, vegetables, grains, and protein foods each supply different nutrients, which help us grow, have energy, and stay healthy.
+
 ## What Different Nutrients Do
 
 **Carbohydrates** are a major energy source. **Proteins** help build and repair body tissues. **Fats** provide stored energy and help the body absorb certain vitamins. **Vitamins and minerals** support many body processes.

@@ -27,6 +27,10 @@ keywords:
 
 The **universe** includes all space, time, matter, and energy. Stars, planets, galaxies, gas, and dust are parts of the universe. Scientists estimate that the universe began expanding about **13.8 billion years ago**.
 
+## What Is Deep Space?
+
+**Deep space** is the part of space far beyond Earth and the Moon. It holds other planets, stars, gas, dust and distant galaxies. Spacecraft such as Voyager 1 travel through deep space, and telescopes let us see objects in deep space that are very far away.
+
 ## What Is a Galaxy?
 
 A **galaxy** is a huge collection of stars, gas, dust, and other matter held together by gravity. Our Sun is one of the many stars in the **Milky Way galaxy**. Many galaxies exist beyond the Milky Way.
