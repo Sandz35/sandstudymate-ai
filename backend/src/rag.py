@@ -36,21 +36,40 @@ def embed(text):
     return json.loads(response["body"].read())["embedding"]
 
 
+SKIP_SECTIONS = ("learning objectives", "hands-on", "answer key")
+
+def _split_front_matter(text):
+    """Return (metadata dict, body) for a note that may start with YAML front matter."""
+    meta = {}
+    if text.startswith("---"):
+        end = text.find("\n---", 3)
+        if end != -1:
+            for line in text[3:end].splitlines():
+                if ":" in line and not line.startswith(" "):
+                    key, value = line.split(":", 1)
+                    meta[key.strip()] = value.strip().strip('"')
+            text = text[end + 4:]
+    return meta, text.strip()
+
+
 def chunk_markdown(text):
-    """Split a note on '## ' headings, keeping the page title on every chunk."""
-    lines = text.splitlines()
-    if not lines:
-        return []
-    title = lines[0].lstrip("# ").strip()
+    """One chunk per '## ' section, prefixed with the note's real title."""
+    meta, body = _split_front_matter(text)
+    lines = body.splitlines()
+    title = meta.get("title", "")
+    if lines and lines[0].startswith("# "):
+        title = title or lines[0][2:].strip()
+        lines = lines[1:]
     chunks, current = [], []
-    for line in lines[1:]:
-        if line.startswith("## ") and current:
-            chunks.append("\n".join(current).strip())
+    for line in lines + ["## "]:  # sentinel flushes the last section
+        if line.startswith("## "):
+            section = "\n".join(l for l in current if l.strip() != "---").strip()
+            heading = current[0].lower() if current else ""
+            if section and not any(s in heading for s in SKIP_SECTIONS):
+                chunks.append(f"{title}\n{section}"[:MAX_CHUNK_CHARS])
             current = []
         current.append(line)
-    if current:
-        chunks.append("\n".join(current).strip())
-    return [f"{title}\n{c}"[:MAX_CHUNK_CHARS] for c in chunks if c]
+    return chunks
 
 
 def load_index():

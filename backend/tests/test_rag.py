@@ -17,3 +17,9 @@ def test_search_ranks_and_filters():
     assert [r["id"] for r in search([1.0, 0.0], chunks, k=2)] == ["a", "c"]
     # the only science chunk scores 0, below MIN_SCORE, so nothing comes back
     assert search([1.0, 0.0], chunks, subject="science") == []
+
+def test_front_matter_gives_title_and_no_metadata_chunk():
+    note = '---\ntitle: "The Digestive System"\ngrade: 5\n---\n\n# The Digestive System\n## Stomach\nThe stomach mixes food with acid.\n'
+    chunks = chunk_markdown(note)
+    assert len(chunks) == 1
+    assert chunks[0].startswith("The Digestive System\n## Stomach")
